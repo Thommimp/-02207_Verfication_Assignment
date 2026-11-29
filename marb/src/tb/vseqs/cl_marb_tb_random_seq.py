@@ -66,7 +66,6 @@ class cl_marb_tb_random_seq(cl_marb_tb_base_seq):
     def __init__(self, name="cl_marb_tb_random_seq"):
         super().__init__(name)
         self.random_config = cl_marb_random_config()
-        self.producer_responses = []
 
     async def body(self):
         self.random_config.randomize()
@@ -104,6 +103,13 @@ class cl_marb_tb_random_seq(cl_marb_tb_base_seq):
             self.sequencer.sdt_prod2_agent_sequencer,
         ]
 
+
+        await self.sequencer.write_ctrl_reg(
+            enabled=True,
+            mode=MarbMode.DYNAMIC,
+        )
+        consumer_task = cocotb.start_soon(self.serve_mif(clk, num_requests=3))
+
         producer_sequences = []
         producer_tasks = []
         for producer in start_order:
@@ -120,37 +126,7 @@ class cl_marb_tb_random_seq(cl_marb_tb_base_seq):
                 prod_seq.start(producer_sequencers[producer])
             ))
 
-        await ClockCycles(clk, 2)
-
-        await self.sequencer.write_ctrl_reg(
-            enabled=True,
-            mode=MarbMode.DYNAMIC,
-        )
-
-        cons_sequences = []
-        responses = []
-        for _ in range(3):
-            while True:
-                # This block is added because we were getting issues where the consumer seq was running,
-                # even when no producer had created a request in that clock cycle. This scenario comes in
-                # because of the random delays added between producer requests.
-                await RisingEdge(clk)
-                await ReadOnly()
-                if str(cocotb.top.m_wr.value) == "1" or str(cocotb.top.m_rd.value) == "1":
-                    break
-
-            cons_seq = cl_sdt_single_zd_seq("cons_random_seq")
-            cons_seq.randomize()
-            cons_sequences.append(cons_seq)
-            cons_task = cocotb.start_soon(
-                cons_seq.start(
-                    self.sequencer.sdt_cons_agent_sequencer
-                )
-            )
-            await with_timeout(cons_task, 10, "us")
-            rsp = await cons_seq.get_response()
-            responses.append(rsp)
-            self.producer_responses.append(int(rsp.data))
+        await with_timeout(consumer_task, 10, "us")
 
         await with_timeout(
             Combine(*producer_tasks),
@@ -167,3 +143,15 @@ class cl_marb_tb_random_seq(cl_marb_tb_base_seq):
             f"order={start_order}, delays={delays}, "
             f"priority=({prio0}, {prio1}, {prio2})"
         )
+
+    async def serve_mif(self, clk, num_requests):
+        for _ in range(num_requests):
+            # Only start a consumer sequence once the arbiter drives a request,
+            # since producers may arrive several cycles apart.
+            await RisingEdge(clk)
+            await ReadOnly()
+
+            cons_seq = cl_sdt_single_zd_seq("cons_random_seq")
+            cons_seq.randomize()
+            await cons_seq.start(self.sequencer.sdt_cons_agent_sequencer)
+            rsp = await cons_seq.get_response()
