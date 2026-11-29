@@ -267,7 +267,7 @@ class cl_marb_tb_base_test(uvm_test):
 
         self.consumer_assert_check_sdt.check_assertions()
         
-        self.consumer_assert_check_ssdt.check_assertions()
+        cocotb.start_soon(self.consumer_assert_check_ssdt.check_assertions())
 
         await self.start_clock()
         self.logger.info("clock started")

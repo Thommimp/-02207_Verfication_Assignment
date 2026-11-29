@@ -44,8 +44,8 @@ class if_sdt_assert_check:
 
             try: 
                 if self.vif.wr.value == 1 or self.vif.rd.value == 1:
-                    assert(self.vif.addr.value.is_resolvable,
-                           f"When wr or rd is high addr was {self.vif.addr.value}")
+                    assert (self.vif.addr.value.is_resolvable), \
+                        f"When wr or rd is high addr was {self.vif.addr.value}"
             except AssertionError as msg:
                 self.passed = False
                 print(msg)
@@ -58,8 +58,8 @@ class if_sdt_assert_check:
 
             try: 
                 if (self.vif.wr.value == 1):
-                    assert(self.vif.wr_data.value.is_resolvable,
-                           f"When wr is high data was {self.vif.wr_data.value}")
+                    assert (self.vif.wr_data.value.is_resolvable), \
+                        f"When wr is high data was {self.vif.wr_data.value}"
             except AssertionError as msg:
                 self.passed = False
                 print(msg)
@@ -72,8 +72,8 @@ class if_sdt_assert_check:
 
             try: 
                 if (self.vif.ack.value == 1):
-                    assert(self.vif.wr.value == 1 or self.vif.rd.value == 1,
-                    f"When ack is high wr was {self.vif.wr.value} and rd was {self.vif.rd.value}")
+                    assert (self.vif.wr.value == 1 or self.vif.rd.value == 1), \
+                        f"When ack is high wr was {self.vif.wr.value} and rd was {self.vif.rd.value}"
             except AssertionError as msg:
                 self.passed = False
                 print(msg)
@@ -85,8 +85,8 @@ class if_sdt_assert_check:
 
             try:
                 if (self.vif.rd.value == 1 and self.vif.ack.value == 1):
-                    assert(self.vif.rd_data.value.is_resolvable,
-                        f"ack and rd is high and rd_data had the value {self.vif.rd_data.value}")
+                    assert (self.vif.rd_data.value.is_resolvable), \
+                        f"ack and rd is high and rd_data had the value {self.vif.rd_data.value}"
                 
             except AssertionError as msg:
                 self.passed = False
