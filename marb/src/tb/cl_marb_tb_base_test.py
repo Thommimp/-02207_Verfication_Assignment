@@ -274,7 +274,7 @@ class cl_marb_tb_base_test(uvm_test):
         await self.trigger_reset()
         
         # Assign virtual sequence
-        self.virtual_sequence = cl_marb_tb_base_seq.create(name="cl_mark_tb_base_seq")
+        self.virtual_sequence = cl_marb_tb_base_seq.create(name="cl_mark_tb_virtual_seq")
 
         self.logger.info("End run_phase() -> MARB base test")
 

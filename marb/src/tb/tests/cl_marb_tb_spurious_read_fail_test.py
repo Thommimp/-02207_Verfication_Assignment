@@ -25,10 +25,7 @@ class cl_marb_tb_spurious_read_test(cl_marb_tb_base_test):
         self.raise_objection()
         await super().run_phase()
 
-        virtual_sequence = cl_marb_tb_base_seq.create(
-            name=f"cl_marb_tb_spurious_read_sequence"
-        )
-        await virtual_sequence.start(
+        await self.virtual_sequence.start(
             seqr=self.marb_tb_env.virtual_sequencer
         )
             
