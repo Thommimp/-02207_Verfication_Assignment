@@ -35,7 +35,7 @@ class cl_marb_tb_random_test(cl_marb_tb_base_test):
             )
             producer_responses.extend(virtual_sequence.producer_responses)
             self.logger.info(
-                f"Completed randomized virtual sequence iteration {iteration + 1}/500"
+                f"Completed randomized virtual sequence iteration {iteration + 1}/50"
             )
 
         render_histogram(

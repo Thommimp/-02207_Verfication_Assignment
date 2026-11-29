@@ -10,7 +10,7 @@ comma := ,
 ROOT_DIR = $(shell pwd)
 
 # Defining path
-RTL_VERSION ?= rtl
+RTL_VERSION ?= rtl_v2
 RTL_DIR = $(ROOT_DIR)/../$(RTL_VERSION)
 
 TB_DIR = $(ROOT_DIR)

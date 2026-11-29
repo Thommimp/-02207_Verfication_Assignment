@@ -1,0 +1,9 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1795430924" />
+    <testcase name="cl_marb_tb_basic_test" classname="tests.cl_marb_tb_basic_test" file="/home/rohit-docker/DTU-2026-02207/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py" lineno="10" time="0.4349370002746582" sim_time_ns="234.0" ratio_time="538.0089526810352" />
+    <testcase name="cl_marb_tb_random_test" classname="tests.cl_marb_tb_random_test" file="/home/rohit-docker/DTU-2026-02207/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py" lineno="11" time="20.55059242248535" sim_time_ns="15141.0" ratio_time="736.7670813924339">
+      <failure error_type="ValueError" error_msg="Can't convert LogicArray to int: it contains non-0/1 values" />
+    </testcase>
+  </testsuite>
+</testsuites>

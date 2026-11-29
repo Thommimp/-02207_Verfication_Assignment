@@ -1,0 +1,2796 @@
+Coverage report for cl_marb_tb_random_test #0 
+------------------------------------------------
+ 
+TYPE covergroup_trans_kind : 28.75%
+    CVP trans_op : 50.00%
+    Bins:
+        RD : 0
+        WR : 155
+    CVP trans_slverr : 50.00%
+    Bins:
+        NO_ERROR : 155
+        ERROR : 0
+    CVP trans_addr : 12.50%
+    Bins:
+        trans_addr[0] : 155
+        trans_addr[1] : 0
+        trans_addr[2] : 0
+        trans_addr[3] : 0
+        trans_addr[4] : 0
+        trans_addr[5] : 0
+        trans_addr[6] : 0
+        trans_addr[7] : 0
+    CROSS cross_op_addr : 6.25%
+    Bins:
+        <RD,trans_addr[0]> : 0
+        <RD,trans_addr[1]> : 0
+        <RD,trans_addr[2]> : 0
+        <RD,trans_addr[3]> : 0
+        <RD,trans_addr[4]> : 0
+        <RD,trans_addr[5]> : 0
+        <RD,trans_addr[6]> : 0
+        <RD,trans_addr[7]> : 0
+        <WR,trans_addr[0]> : 155
+        <WR,trans_addr[1]> : 0
+        <WR,trans_addr[2]> : 0
+        <WR,trans_addr[3]> : 0
+        <WR,trans_addr[4]> : 0
+        <WR,trans_addr[5]> : 0
+        <WR,trans_addr[6]> : 0
+        <WR,trans_addr[7]> : 0
+    CROSS cross_op_slverr : 25.00%
+    Bins:
+        <RD,NO_ERROR> : 0
+        <RD,ERROR> : 0
+        <WR,NO_ERROR> : 155
+        <WR,ERROR> : 0
+    INST uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_kind : 28.75%
+        CVP trans_op : 50.00%
+        Bins:
+            RD : 0
+            WR : 5
+        CVP trans_slverr : 50.00%
+        Bins:
+            NO_ERROR : 5
+            ERROR : 0
+        CVP trans_addr : 12.50%
+        Bins:
+            trans_addr[0] : 5
+            trans_addr[1] : 0
+            trans_addr[2] : 0
+            trans_addr[3] : 0
+            trans_addr[4] : 0
+            trans_addr[5] : 0
+            trans_addr[6] : 0
+            trans_addr[7] : 0
+        CROSS cross_op_addr : 6.25%
+        Bins:
+            <RD,trans_addr[0]> : 0
+            <RD,trans_addr[1]> : 0
+            <RD,trans_addr[2]> : 0
+            <RD,trans_addr[3]> : 0
+            <RD,trans_addr[4]> : 0
+            <RD,trans_addr[5]> : 0
+            <RD,trans_addr[6]> : 0
+            <RD,trans_addr[7]> : 0
+            <WR,trans_addr[0]> : 5
+            <WR,trans_addr[1]> : 0
+            <WR,trans_addr[2]> : 0
+            <WR,trans_addr[3]> : 0
+            <WR,trans_addr[4]> : 0
+            <WR,trans_addr[5]> : 0
+            <WR,trans_addr[6]> : 0
+            <WR,trans_addr[7]> : 0
+        CROSS cross_op_slverr : 25.00%
+        Bins:
+            <RD,NO_ERROR> : 0
+            <RD,ERROR> : 0
+            <WR,NO_ERROR> : 5
+            <WR,ERROR> : 0
+    INST uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_kind_1 : 28.75%
+        CVP trans_op : 50.00%
+        Bins:
+            RD : 0
+            WR : 150
+        CVP trans_slverr : 50.00%
+        Bins:
+            NO_ERROR : 150
+            ERROR : 0
+        CVP trans_addr : 12.50%
+        Bins:
+            trans_addr[0] : 150
+            trans_addr[1] : 0
+            trans_addr[2] : 0
+            trans_addr[3] : 0
+            trans_addr[4] : 0
+            trans_addr[5] : 0
+            trans_addr[6] : 0
+            trans_addr[7] : 0
+        CROSS cross_op_addr : 6.25%
+        Bins:
+            <RD,trans_addr[0]> : 0
+            <RD,trans_addr[1]> : 0
+            <RD,trans_addr[2]> : 0
+            <RD,trans_addr[3]> : 0
+            <RD,trans_addr[4]> : 0
+            <RD,trans_addr[5]> : 0
+            <RD,trans_addr[6]> : 0
+            <RD,trans_addr[7]> : 0
+            <WR,trans_addr[0]> : 150
+            <WR,trans_addr[1]> : 0
+            <WR,trans_addr[2]> : 0
+            <WR,trans_addr[3]> : 0
+            <WR,trans_addr[4]> : 0
+            <WR,trans_addr[5]> : 0
+            <WR,trans_addr[6]> : 0
+            <WR,trans_addr[7]> : 0
+        CROSS cross_op_slverr : 25.00%
+        Bins:
+            <RD,NO_ERROR> : 0
+            <RD,ERROR> : 0
+            <WR,NO_ERROR> : 150
+            <WR,ERROR> : 0
+TYPE covergroup_trans_data : 70.31%
+    CVP trans_bitno : 100.00%
+    Bins:
+        trans_bitno[0] : 155
+        trans_bitno[1] : 155
+        trans_bitno[2] : 155
+        trans_bitno[3] : 155
+        trans_bitno[4] : 155
+        trans_bitno[5] : 155
+        trans_bitno[6] : 155
+        trans_bitno[7] : 155
+        trans_bitno[8] : 155
+        trans_bitno[9] : 155
+        trans_bitno[10] : 155
+        trans_bitno[11] : 155
+        trans_bitno[12] : 155
+        trans_bitno[13] : 155
+        trans_bitno[14] : 155
+        trans_bitno[15] : 155
+        trans_bitno[16] : 155
+        trans_bitno[17] : 155
+        trans_bitno[18] : 155
+        trans_bitno[19] : 155
+        trans_bitno[20] : 155
+        trans_bitno[21] : 155
+        trans_bitno[22] : 155
+        trans_bitno[23] : 155
+        trans_bitno[24] : 155
+        trans_bitno[25] : 155
+        trans_bitno[26] : 155
+        trans_bitno[27] : 155
+        trans_bitno[28] : 155
+        trans_bitno[29] : 155
+        trans_bitno[30] : 155
+        trans_bitno[31] : 155
+    CVP trans_data : 100.00%
+    Bins:
+        ZERO : 4621
+        ONE : 339
+    CVP trans_data_type : 50.00%
+    Bins:
+        RD : 0
+        WR : 4960
+    CROSS cross_data_bits_type : 31.25%
+    Bins:
+        <trans_bitno[0],RD,ZERO> : 0
+        <trans_bitno[0],RD,ONE> : 0
+        <trans_bitno[0],WR,ZERO> : 84
+        <trans_bitno[0],WR,ONE> : 71
+        <trans_bitno[1],RD,ZERO> : 0
+        <trans_bitno[1],RD,ONE> : 0
+        <trans_bitno[1],WR,ZERO> : 27
+        <trans_bitno[1],WR,ONE> : 128
+        <trans_bitno[2],RD,ZERO> : 0
+        <trans_bitno[2],RD,ONE> : 0
+        <trans_bitno[2],WR,ZERO> : 135
+        <trans_bitno[2],WR,ONE> : 20
+        <trans_bitno[3],RD,ZERO> : 0
+        <trans_bitno[3],RD,ONE> : 0
+        <trans_bitno[3],WR,ZERO> : 134
+        <trans_bitno[3],WR,ONE> : 21
+        <trans_bitno[4],RD,ZERO> : 0
+        <trans_bitno[4],RD,ONE> : 0
+        <trans_bitno[4],WR,ZERO> : 131
+        <trans_bitno[4],WR,ONE> : 24
+        <trans_bitno[5],RD,ZERO> : 0
+        <trans_bitno[5],RD,ONE> : 0
+        <trans_bitno[5],WR,ZERO> : 127
+        <trans_bitno[5],WR,ONE> : 28
+        <trans_bitno[6],RD,ZERO> : 0
+        <trans_bitno[6],RD,ONE> : 0
+        <trans_bitno[6],WR,ZERO> : 132
+        <trans_bitno[6],WR,ONE> : 23
+        <trans_bitno[7],RD,ZERO> : 0
+        <trans_bitno[7],RD,ONE> : 0
+        <trans_bitno[7],WR,ZERO> : 131
+        <trans_bitno[7],WR,ONE> : 24
+        <trans_bitno[8],RD,ZERO> : 0
+        <trans_bitno[8],RD,ONE> : 0
+        <trans_bitno[8],WR,ZERO> : 155
+        <trans_bitno[8],WR,ONE> : 0
+        <trans_bitno[9],RD,ZERO> : 0
+        <trans_bitno[9],RD,ONE> : 0
+        <trans_bitno[9],WR,ZERO> : 155
+        <trans_bitno[9],WR,ONE> : 0
+        <trans_bitno[10],RD,ZERO> : 0
+        <trans_bitno[10],RD,ONE> : 0
+        <trans_bitno[10],WR,ZERO> : 155
+        <trans_bitno[10],WR,ONE> : 0
+        <trans_bitno[11],RD,ZERO> : 0
+        <trans_bitno[11],RD,ONE> : 0
+        <trans_bitno[11],WR,ZERO> : 155
+        <trans_bitno[11],WR,ONE> : 0
+        <trans_bitno[12],RD,ZERO> : 0
+        <trans_bitno[12],RD,ONE> : 0
+        <trans_bitno[12],WR,ZERO> : 155
+        <trans_bitno[12],WR,ONE> : 0
+        <trans_bitno[13],RD,ZERO> : 0
+        <trans_bitno[13],RD,ONE> : 0
+        <trans_bitno[13],WR,ZERO> : 155
+        <trans_bitno[13],WR,ONE> : 0
+        <trans_bitno[14],RD,ZERO> : 0
+        <trans_bitno[14],RD,ONE> : 0
+        <trans_bitno[14],WR,ZERO> : 155
+        <trans_bitno[14],WR,ONE> : 0
+        <trans_bitno[15],RD,ZERO> : 0
+        <trans_bitno[15],RD,ONE> : 0
+        <trans_bitno[15],WR,ZERO> : 155
+        <trans_bitno[15],WR,ONE> : 0
+        <trans_bitno[16],RD,ZERO> : 0
+        <trans_bitno[16],RD,ONE> : 0
+        <trans_bitno[16],WR,ZERO> : 155
+        <trans_bitno[16],WR,ONE> : 0
+        <trans_bitno[17],RD,ZERO> : 0
+        <trans_bitno[17],RD,ONE> : 0
+        <trans_bitno[17],WR,ZERO> : 155
+        <trans_bitno[17],WR,ONE> : 0
+        <trans_bitno[18],RD,ZERO> : 0
+        <trans_bitno[18],RD,ONE> : 0
+        <trans_bitno[18],WR,ZERO> : 155
+        <trans_bitno[18],WR,ONE> : 0
+        <trans_bitno[19],RD,ZERO> : 0
+        <trans_bitno[19],RD,ONE> : 0
+        <trans_bitno[19],WR,ZERO> : 155
+        <trans_bitno[19],WR,ONE> : 0
+        <trans_bitno[20],RD,ZERO> : 0
+        <trans_bitno[20],RD,ONE> : 0
+        <trans_bitno[20],WR,ZERO> : 155
+        <trans_bitno[20],WR,ONE> : 0
+        <trans_bitno[21],RD,ZERO> : 0
+        <trans_bitno[21],RD,ONE> : 0
+        <trans_bitno[21],WR,ZERO> : 155
+        <trans_bitno[21],WR,ONE> : 0
+        <trans_bitno[22],RD,ZERO> : 0
+        <trans_bitno[22],RD,ONE> : 0
+        <trans_bitno[22],WR,ZERO> : 155
+        <trans_bitno[22],WR,ONE> : 0
+        <trans_bitno[23],RD,ZERO> : 0
+        <trans_bitno[23],RD,ONE> : 0
+        <trans_bitno[23],WR,ZERO> : 155
+        <trans_bitno[23],WR,ONE> : 0
+        <trans_bitno[24],RD,ZERO> : 0
+        <trans_bitno[24],RD,ONE> : 0
+        <trans_bitno[24],WR,ZERO> : 155
+        <trans_bitno[24],WR,ONE> : 0
+        <trans_bitno[25],RD,ZERO> : 0
+        <trans_bitno[25],RD,ONE> : 0
+        <trans_bitno[25],WR,ZERO> : 155
+        <trans_bitno[25],WR,ONE> : 0
+        <trans_bitno[26],RD,ZERO> : 0
+        <trans_bitno[26],RD,ONE> : 0
+        <trans_bitno[26],WR,ZERO> : 155
+        <trans_bitno[26],WR,ONE> : 0
+        <trans_bitno[27],RD,ZERO> : 0
+        <trans_bitno[27],RD,ONE> : 0
+        <trans_bitno[27],WR,ZERO> : 155
+        <trans_bitno[27],WR,ONE> : 0
+        <trans_bitno[28],RD,ZERO> : 0
+        <trans_bitno[28],RD,ONE> : 0
+        <trans_bitno[28],WR,ZERO> : 155
+        <trans_bitno[28],WR,ONE> : 0
+        <trans_bitno[29],RD,ZERO> : 0
+        <trans_bitno[29],RD,ONE> : 0
+        <trans_bitno[29],WR,ZERO> : 155
+        <trans_bitno[29],WR,ONE> : 0
+        <trans_bitno[30],RD,ZERO> : 0
+        <trans_bitno[30],RD,ONE> : 0
+        <trans_bitno[30],WR,ZERO> : 155
+        <trans_bitno[30],WR,ONE> : 0
+        <trans_bitno[31],RD,ZERO> : 0
+        <trans_bitno[31],RD,ONE> : 0
+        <trans_bitno[31],WR,ZERO> : 155
+        <trans_bitno[31],WR,ONE> : 0
+    INST uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_data : 69.34%
+        CVP trans_bitno : 100.00%
+        Bins:
+            trans_bitno[0] : 5
+            trans_bitno[1] : 5
+            trans_bitno[2] : 5
+            trans_bitno[3] : 5
+            trans_bitno[4] : 5
+            trans_bitno[5] : 5
+            trans_bitno[6] : 5
+            trans_bitno[7] : 5
+            trans_bitno[8] : 5
+            trans_bitno[9] : 5
+            trans_bitno[10] : 5
+            trans_bitno[11] : 5
+            trans_bitno[12] : 5
+            trans_bitno[13] : 5
+            trans_bitno[14] : 5
+            trans_bitno[15] : 5
+            trans_bitno[16] : 5
+            trans_bitno[17] : 5
+            trans_bitno[18] : 5
+            trans_bitno[19] : 5
+            trans_bitno[20] : 5
+            trans_bitno[21] : 5
+            trans_bitno[22] : 5
+            trans_bitno[23] : 5
+            trans_bitno[24] : 5
+            trans_bitno[25] : 5
+            trans_bitno[26] : 5
+            trans_bitno[27] : 5
+            trans_bitno[28] : 5
+            trans_bitno[29] : 5
+            trans_bitno[30] : 5
+            trans_bitno[31] : 5
+        CVP trans_data : 100.00%
+        Bins:
+            ZERO : 155
+            ONE : 5
+        CVP trans_data_type : 50.00%
+        Bins:
+            RD : 0
+            WR : 160
+        CROSS cross_data_bits_type : 27.34%
+        Bins:
+            <trans_bitno[0],RD,ZERO> : 0
+            <trans_bitno[0],RD,ONE> : 0
+            <trans_bitno[0],WR,ZERO> : 3
+            <trans_bitno[0],WR,ONE> : 2
+            <trans_bitno[1],RD,ZERO> : 0
+            <trans_bitno[1],RD,ONE> : 0
+            <trans_bitno[1],WR,ZERO> : 3
+            <trans_bitno[1],WR,ONE> : 2
+            <trans_bitno[2],RD,ZERO> : 0
+            <trans_bitno[2],RD,ONE> : 0
+            <trans_bitno[2],WR,ZERO> : 5
+            <trans_bitno[2],WR,ONE> : 0
+            <trans_bitno[3],RD,ZERO> : 0
+            <trans_bitno[3],RD,ONE> : 0
+            <trans_bitno[3],WR,ZERO> : 5
+            <trans_bitno[3],WR,ONE> : 0
+            <trans_bitno[4],RD,ZERO> : 0
+            <trans_bitno[4],RD,ONE> : 0
+            <trans_bitno[4],WR,ZERO> : 4
+            <trans_bitno[4],WR,ONE> : 1
+            <trans_bitno[5],RD,ZERO> : 0
+            <trans_bitno[5],RD,ONE> : 0
+            <trans_bitno[5],WR,ZERO> : 5
+            <trans_bitno[5],WR,ONE> : 0
+            <trans_bitno[6],RD,ZERO> : 0
+            <trans_bitno[6],RD,ONE> : 0
+            <trans_bitno[6],WR,ZERO> : 5
+            <trans_bitno[6],WR,ONE> : 0
+            <trans_bitno[7],RD,ZERO> : 0
+            <trans_bitno[7],RD,ONE> : 0
+            <trans_bitno[7],WR,ZERO> : 5
+            <trans_bitno[7],WR,ONE> : 0
+            <trans_bitno[8],RD,ZERO> : 0
+            <trans_bitno[8],RD,ONE> : 0
+            <trans_bitno[8],WR,ZERO> : 5
+            <trans_bitno[8],WR,ONE> : 0
+            <trans_bitno[9],RD,ZERO> : 0
+            <trans_bitno[9],RD,ONE> : 0
+            <trans_bitno[9],WR,ZERO> : 5
+            <trans_bitno[9],WR,ONE> : 0
+            <trans_bitno[10],RD,ZERO> : 0
+            <trans_bitno[10],RD,ONE> : 0
+            <trans_bitno[10],WR,ZERO> : 5
+            <trans_bitno[10],WR,ONE> : 0
+            <trans_bitno[11],RD,ZERO> : 0
+            <trans_bitno[11],RD,ONE> : 0
+            <trans_bitno[11],WR,ZERO> : 5
+            <trans_bitno[11],WR,ONE> : 0
+            <trans_bitno[12],RD,ZERO> : 0
+            <trans_bitno[12],RD,ONE> : 0
+            <trans_bitno[12],WR,ZERO> : 5
+            <trans_bitno[12],WR,ONE> : 0
+            <trans_bitno[13],RD,ZERO> : 0
+            <trans_bitno[13],RD,ONE> : 0
+            <trans_bitno[13],WR,ZERO> : 5
+            <trans_bitno[13],WR,ONE> : 0
+            <trans_bitno[14],RD,ZERO> : 0
+            <trans_bitno[14],RD,ONE> : 0
+            <trans_bitno[14],WR,ZERO> : 5
+            <trans_bitno[14],WR,ONE> : 0
+            <trans_bitno[15],RD,ZERO> : 0
+            <trans_bitno[15],RD,ONE> : 0
+            <trans_bitno[15],WR,ZERO> : 5
+            <trans_bitno[15],WR,ONE> : 0
+            <trans_bitno[16],RD,ZERO> : 0
+            <trans_bitno[16],RD,ONE> : 0
+            <trans_bitno[16],WR,ZERO> : 5
+            <trans_bitno[16],WR,ONE> : 0
+            <trans_bitno[17],RD,ZERO> : 0
+            <trans_bitno[17],RD,ONE> : 0
+            <trans_bitno[17],WR,ZERO> : 5
+            <trans_bitno[17],WR,ONE> : 0
+            <trans_bitno[18],RD,ZERO> : 0
+            <trans_bitno[18],RD,ONE> : 0
+            <trans_bitno[18],WR,ZERO> : 5
+            <trans_bitno[18],WR,ONE> : 0
+            <trans_bitno[19],RD,ZERO> : 0
+            <trans_bitno[19],RD,ONE> : 0
+            <trans_bitno[19],WR,ZERO> : 5
+            <trans_bitno[19],WR,ONE> : 0
+            <trans_bitno[20],RD,ZERO> : 0
+            <trans_bitno[20],RD,ONE> : 0
+            <trans_bitno[20],WR,ZERO> : 5
+            <trans_bitno[20],WR,ONE> : 0
+            <trans_bitno[21],RD,ZERO> : 0
+            <trans_bitno[21],RD,ONE> : 0
+            <trans_bitno[21],WR,ZERO> : 5
+            <trans_bitno[21],WR,ONE> : 0
+            <trans_bitno[22],RD,ZERO> : 0
+            <trans_bitno[22],RD,ONE> : 0
+            <trans_bitno[22],WR,ZERO> : 5
+            <trans_bitno[22],WR,ONE> : 0
+            <trans_bitno[23],RD,ZERO> : 0
+            <trans_bitno[23],RD,ONE> : 0
+            <trans_bitno[23],WR,ZERO> : 5
+            <trans_bitno[23],WR,ONE> : 0
+            <trans_bitno[24],RD,ZERO> : 0
+            <trans_bitno[24],RD,ONE> : 0
+            <trans_bitno[24],WR,ZERO> : 5
+            <trans_bitno[24],WR,ONE> : 0
+            <trans_bitno[25],RD,ZERO> : 0
+            <trans_bitno[25],RD,ONE> : 0
+            <trans_bitno[25],WR,ZERO> : 5
+            <trans_bitno[25],WR,ONE> : 0
+            <trans_bitno[26],RD,ZERO> : 0
+            <trans_bitno[26],RD,ONE> : 0
+            <trans_bitno[26],WR,ZERO> : 5
+            <trans_bitno[26],WR,ONE> : 0
+            <trans_bitno[27],RD,ZERO> : 0
+            <trans_bitno[27],RD,ONE> : 0
+            <trans_bitno[27],WR,ZERO> : 5
+            <trans_bitno[27],WR,ONE> : 0
+            <trans_bitno[28],RD,ZERO> : 0
+            <trans_bitno[28],RD,ONE> : 0
+            <trans_bitno[28],WR,ZERO> : 5
+            <trans_bitno[28],WR,ONE> : 0
+            <trans_bitno[29],RD,ZERO> : 0
+            <trans_bitno[29],RD,ONE> : 0
+            <trans_bitno[29],WR,ZERO> : 5
+            <trans_bitno[29],WR,ONE> : 0
+            <trans_bitno[30],RD,ZERO> : 0
+            <trans_bitno[30],RD,ONE> : 0
+            <trans_bitno[30],WR,ZERO> : 5
+            <trans_bitno[30],WR,ONE> : 0
+            <trans_bitno[31],RD,ZERO> : 0
+            <trans_bitno[31],RD,ONE> : 0
+            <trans_bitno[31],WR,ZERO> : 5
+            <trans_bitno[31],WR,ONE> : 0
+    INST uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_data_1 : 70.31%
+        CVP trans_bitno : 100.00%
+        Bins:
+            trans_bitno[0] : 150
+            trans_bitno[1] : 150
+            trans_bitno[2] : 150
+            trans_bitno[3] : 150
+            trans_bitno[4] : 150
+            trans_bitno[5] : 150
+            trans_bitno[6] : 150
+            trans_bitno[7] : 150
+            trans_bitno[8] : 150
+            trans_bitno[9] : 150
+            trans_bitno[10] : 150
+            trans_bitno[11] : 150
+            trans_bitno[12] : 150
+            trans_bitno[13] : 150
+            trans_bitno[14] : 150
+            trans_bitno[15] : 150
+            trans_bitno[16] : 150
+            trans_bitno[17] : 150
+            trans_bitno[18] : 150
+            trans_bitno[19] : 150
+            trans_bitno[20] : 150
+            trans_bitno[21] : 150
+            trans_bitno[22] : 150
+            trans_bitno[23] : 150
+            trans_bitno[24] : 150
+            trans_bitno[25] : 150
+            trans_bitno[26] : 150
+            trans_bitno[27] : 150
+            trans_bitno[28] : 150
+            trans_bitno[29] : 150
+            trans_bitno[30] : 150
+            trans_bitno[31] : 150
+        CVP trans_data : 100.00%
+        Bins:
+            ZERO : 4466
+            ONE : 334
+        CVP trans_data_type : 50.00%
+        Bins:
+            RD : 0
+            WR : 4800
+        CROSS cross_data_bits_type : 31.25%
+        Bins:
+            <trans_bitno[0],RD,ZERO> : 0
+            <trans_bitno[0],RD,ONE> : 0
+            <trans_bitno[0],WR,ZERO> : 81
+            <trans_bitno[0],WR,ONE> : 69
+            <trans_bitno[1],RD,ZERO> : 0
+            <trans_bitno[1],RD,ONE> : 0
+            <trans_bitno[1],WR,ZERO> : 24
+            <trans_bitno[1],WR,ONE> : 126
+            <trans_bitno[2],RD,ZERO> : 0
+            <trans_bitno[2],RD,ONE> : 0
+            <trans_bitno[2],WR,ZERO> : 130
+            <trans_bitno[2],WR,ONE> : 20
+            <trans_bitno[3],RD,ZERO> : 0
+            <trans_bitno[3],RD,ONE> : 0
+            <trans_bitno[3],WR,ZERO> : 129
+            <trans_bitno[3],WR,ONE> : 21
+            <trans_bitno[4],RD,ZERO> : 0
+            <trans_bitno[4],RD,ONE> : 0
+            <trans_bitno[4],WR,ZERO> : 127
+            <trans_bitno[4],WR,ONE> : 23
+            <trans_bitno[5],RD,ZERO> : 0
+            <trans_bitno[5],RD,ONE> : 0
+            <trans_bitno[5],WR,ZERO> : 122
+            <trans_bitno[5],WR,ONE> : 28
+            <trans_bitno[6],RD,ZERO> : 0
+            <trans_bitno[6],RD,ONE> : 0
+            <trans_bitno[6],WR,ZERO> : 127
+            <trans_bitno[6],WR,ONE> : 23
+            <trans_bitno[7],RD,ZERO> : 0
+            <trans_bitno[7],RD,ONE> : 0
+            <trans_bitno[7],WR,ZERO> : 126
+            <trans_bitno[7],WR,ONE> : 24
+            <trans_bitno[8],RD,ZERO> : 0
+            <trans_bitno[8],RD,ONE> : 0
+            <trans_bitno[8],WR,ZERO> : 150
+            <trans_bitno[8],WR,ONE> : 0
+            <trans_bitno[9],RD,ZERO> : 0
+            <trans_bitno[9],RD,ONE> : 0
+            <trans_bitno[9],WR,ZERO> : 150
+            <trans_bitno[9],WR,ONE> : 0
+            <trans_bitno[10],RD,ZERO> : 0
+            <trans_bitno[10],RD,ONE> : 0
+            <trans_bitno[10],WR,ZERO> : 150
+            <trans_bitno[10],WR,ONE> : 0
+            <trans_bitno[11],RD,ZERO> : 0
+            <trans_bitno[11],RD,ONE> : 0
+            <trans_bitno[11],WR,ZERO> : 150
+            <trans_bitno[11],WR,ONE> : 0
+            <trans_bitno[12],RD,ZERO> : 0
+            <trans_bitno[12],RD,ONE> : 0
+            <trans_bitno[12],WR,ZERO> : 150
+            <trans_bitno[12],WR,ONE> : 0
+            <trans_bitno[13],RD,ZERO> : 0
+            <trans_bitno[13],RD,ONE> : 0
+            <trans_bitno[13],WR,ZERO> : 150
+            <trans_bitno[13],WR,ONE> : 0
+            <trans_bitno[14],RD,ZERO> : 0
+            <trans_bitno[14],RD,ONE> : 0
+            <trans_bitno[14],WR,ZERO> : 150
+            <trans_bitno[14],WR,ONE> : 0
+            <trans_bitno[15],RD,ZERO> : 0
+            <trans_bitno[15],RD,ONE> : 0
+            <trans_bitno[15],WR,ZERO> : 150
+            <trans_bitno[15],WR,ONE> : 0
+            <trans_bitno[16],RD,ZERO> : 0
+            <trans_bitno[16],RD,ONE> : 0
+            <trans_bitno[16],WR,ZERO> : 150
+            <trans_bitno[16],WR,ONE> : 0
+            <trans_bitno[17],RD,ZERO> : 0
+            <trans_bitno[17],RD,ONE> : 0
+            <trans_bitno[17],WR,ZERO> : 150
+            <trans_bitno[17],WR,ONE> : 0
+            <trans_bitno[18],RD,ZERO> : 0
+            <trans_bitno[18],RD,ONE> : 0
+            <trans_bitno[18],WR,ZERO> : 150
+            <trans_bitno[18],WR,ONE> : 0
+            <trans_bitno[19],RD,ZERO> : 0
+            <trans_bitno[19],RD,ONE> : 0
+            <trans_bitno[19],WR,ZERO> : 150
+            <trans_bitno[19],WR,ONE> : 0
+            <trans_bitno[20],RD,ZERO> : 0
+            <trans_bitno[20],RD,ONE> : 0
+            <trans_bitno[20],WR,ZERO> : 150
+            <trans_bitno[20],WR,ONE> : 0
+            <trans_bitno[21],RD,ZERO> : 0
+            <trans_bitno[21],RD,ONE> : 0
+            <trans_bitno[21],WR,ZERO> : 150
+            <trans_bitno[21],WR,ONE> : 0
+            <trans_bitno[22],RD,ZERO> : 0
+            <trans_bitno[22],RD,ONE> : 0
+            <trans_bitno[22],WR,ZERO> : 150
+            <trans_bitno[22],WR,ONE> : 0
+            <trans_bitno[23],RD,ZERO> : 0
+            <trans_bitno[23],RD,ONE> : 0
+            <trans_bitno[23],WR,ZERO> : 150
+            <trans_bitno[23],WR,ONE> : 0
+            <trans_bitno[24],RD,ZERO> : 0
+            <trans_bitno[24],RD,ONE> : 0
+            <trans_bitno[24],WR,ZERO> : 150
+            <trans_bitno[24],WR,ONE> : 0
+            <trans_bitno[25],RD,ZERO> : 0
+            <trans_bitno[25],RD,ONE> : 0
+            <trans_bitno[25],WR,ZERO> : 150
+            <trans_bitno[25],WR,ONE> : 0
+            <trans_bitno[26],RD,ZERO> : 0
+            <trans_bitno[26],RD,ONE> : 0
+            <trans_bitno[26],WR,ZERO> : 150
+            <trans_bitno[26],WR,ONE> : 0
+            <trans_bitno[27],RD,ZERO> : 0
+            <trans_bitno[27],RD,ONE> : 0
+            <trans_bitno[27],WR,ZERO> : 150
+            <trans_bitno[27],WR,ONE> : 0
+            <trans_bitno[28],RD,ZERO> : 0
+            <trans_bitno[28],RD,ONE> : 0
+            <trans_bitno[28],WR,ZERO> : 150
+            <trans_bitno[28],WR,ONE> : 0
+            <trans_bitno[29],RD,ZERO> : 0
+            <trans_bitno[29],RD,ONE> : 0
+            <trans_bitno[29],WR,ZERO> : 150
+            <trans_bitno[29],WR,ONE> : 0
+            <trans_bitno[30],RD,ZERO> : 0
+            <trans_bitno[30],RD,ONE> : 0
+            <trans_bitno[30],WR,ZERO> : 150
+            <trans_bitno[30],WR,ONE> : 0
+            <trans_bitno[31],RD,ZERO> : 0
+            <trans_bitno[31],RD,ONE> : 0
+            <trans_bitno[31],WR,ZERO> : 150
+            <trans_bitno[31],WR,ONE> : 0
+TYPE covergroup_fulltrans : 75.00%
+    CVP fulltrans_access : 50.00%
+    Bins:
+        RD : 0
+        WR : 312
+    CVP fulltrans_addr : 100.00%
+    Bins:
+        low : 108
+        med : 78
+        high : 126
+    CVP fulltrans_data : 100.00%
+    Bins:
+        low : 116
+        med : 102
+        high : 94
+    CROSS fulltrans_cross : 50.00%
+    Bins:
+        <RD,low,low> : 0
+        <RD,low,med> : 0
+        <RD,low,high> : 0
+        <RD,med,low> : 0
+        <RD,med,med> : 0
+        <RD,med,high> : 0
+        <RD,high,low> : 0
+        <RD,high,med> : 0
+        <RD,high,high> : 0
+        <WR,low,low> : 46
+        <WR,low,med> : 28
+        <WR,low,high> : 34
+        <WR,med,low> : 30
+        <WR,med,med> : 28
+        <WR,med,high> : 20
+        <WR,high,low> : 40
+        <WR,high,med> : 46
+        <WR,high,high> : 40
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod0_agent.coverage.cg_fulltrans : 30.56%
+        CVP fulltrans_access : 50.00%
+        Bins:
+            RD : 0
+            WR : 2
+        CVP fulltrans_addr : 33.33%
+        Bins:
+            low : 2
+            med : 0
+            high : 0
+        CVP fulltrans_data : 33.33%
+        Bins:
+            low : 2
+            med : 0
+            high : 0
+        CROSS fulltrans_cross : 5.56%
+        Bins:
+            <RD,low,low> : 0
+            <RD,low,med> : 0
+            <RD,low,high> : 0
+            <RD,med,low> : 0
+            <RD,med,med> : 0
+            <RD,med,high> : 0
+            <RD,high,low> : 0
+            <RD,high,med> : 0
+            <RD,high,high> : 0
+            <WR,low,low> : 2
+            <WR,low,med> : 0
+            <WR,low,high> : 0
+            <WR,med,low> : 0
+            <WR,med,med> : 0
+            <WR,med,high> : 0
+            <WR,high,low> : 0
+            <WR,high,med> : 0
+            <WR,high,high> : 0
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod1_agent.coverage.cg_fulltrans : 30.56%
+        CVP fulltrans_access : 50.00%
+        Bins:
+            RD : 0
+            WR : 2
+        CVP fulltrans_addr : 33.33%
+        Bins:
+            low : 2
+            med : 0
+            high : 0
+        CVP fulltrans_data : 33.33%
+        Bins:
+            low : 2
+            med : 0
+            high : 0
+        CROSS fulltrans_cross : 5.56%
+        Bins:
+            <RD,low,low> : 0
+            <RD,low,med> : 0
+            <RD,low,high> : 0
+            <RD,med,low> : 0
+            <RD,med,med> : 0
+            <RD,med,high> : 0
+            <RD,high,low> : 0
+            <RD,high,med> : 0
+            <RD,high,high> : 0
+            <WR,low,low> : 2
+            <WR,low,med> : 0
+            <WR,low,high> : 0
+            <WR,med,low> : 0
+            <WR,med,med> : 0
+            <WR,med,high> : 0
+            <WR,high,low> : 0
+            <WR,high,med> : 0
+            <WR,high,high> : 0
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod2_agent.coverage.cg_fulltrans : 30.56%
+        CVP fulltrans_access : 50.00%
+        Bins:
+            RD : 0
+            WR : 2
+        CVP fulltrans_addr : 33.33%
+        Bins:
+            low : 2
+            med : 0
+            high : 0
+        CVP fulltrans_data : 33.33%
+        Bins:
+            low : 2
+            med : 0
+            high : 0
+        CROSS fulltrans_cross : 5.56%
+        Bins:
+            <RD,low,low> : 0
+            <RD,low,med> : 0
+            <RD,low,high> : 0
+            <RD,med,low> : 0
+            <RD,med,med> : 0
+            <RD,med,high> : 0
+            <RD,high,low> : 0
+            <RD,high,med> : 0
+            <RD,high,high> : 0
+            <WR,low,low> : 2
+            <WR,low,med> : 0
+            <WR,low,high> : 0
+            <WR,med,low> : 0
+            <WR,med,med> : 0
+            <WR,med,high> : 0
+            <WR,high,low> : 0
+            <WR,high,med> : 0
+            <WR,high,high> : 0
+    INST uvm_test_top.marb_tb_env.uvc_sdt_cons_agent.coverage.cg_fulltrans : 30.56%
+        CVP fulltrans_access : 50.00%
+        Bins:
+            RD : 0
+            WR : 6
+        CVP fulltrans_addr : 33.33%
+        Bins:
+            low : 6
+            med : 0
+            high : 0
+        CVP fulltrans_data : 33.33%
+        Bins:
+            low : 6
+            med : 0
+            high : 0
+        CROSS fulltrans_cross : 5.56%
+        Bins:
+            <RD,low,low> : 0
+            <RD,low,med> : 0
+            <RD,low,high> : 0
+            <RD,med,low> : 0
+            <RD,med,med> : 0
+            <RD,med,high> : 0
+            <RD,high,low> : 0
+            <RD,high,med> : 0
+            <RD,high,high> : 0
+            <WR,low,low> : 6
+            <WR,low,med> : 0
+            <WR,low,high> : 0
+            <WR,med,low> : 0
+            <WR,med,med> : 0
+            <WR,med,high> : 0
+            <WR,high,low> : 0
+            <WR,high,med> : 0
+            <WR,high,high> : 0
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod0_agent.coverage.cg_fulltrans_1 : 75.00%
+        CVP fulltrans_access : 50.00%
+        Bins:
+            RD : 0
+            WR : 50
+        CVP fulltrans_addr : 100.00%
+        Bins:
+            low : 20
+            med : 12
+            high : 18
+        CVP fulltrans_data : 100.00%
+        Bins:
+            low : 19
+            med : 13
+            high : 18
+        CROSS fulltrans_cross : 50.00%
+        Bins:
+            <RD,low,low> : 0
+            <RD,low,med> : 0
+            <RD,low,high> : 0
+            <RD,med,low> : 0
+            <RD,med,med> : 0
+            <RD,med,high> : 0
+            <RD,high,low> : 0
+            <RD,high,med> : 0
+            <RD,high,high> : 0
+            <WR,low,low> : 9
+            <WR,low,med> : 4
+            <WR,low,high> : 7
+            <WR,med,low> : 5
+            <WR,med,med> : 2
+            <WR,med,high> : 5
+            <WR,high,low> : 5
+            <WR,high,med> : 7
+            <WR,high,high> : 6
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod1_agent.coverage.cg_fulltrans_1 : 75.00%
+        CVP fulltrans_access : 50.00%
+        Bins:
+            RD : 0
+            WR : 50
+        CVP fulltrans_addr : 100.00%
+        Bins:
+            low : 16
+            med : 11
+            high : 23
+        CVP fulltrans_data : 100.00%
+        Bins:
+            low : 17
+            med : 17
+            high : 16
+        CROSS fulltrans_cross : 50.00%
+        Bins:
+            <RD,low,low> : 0
+            <RD,low,med> : 0
+            <RD,low,high> : 0
+            <RD,med,low> : 0
+            <RD,med,med> : 0
+            <RD,med,high> : 0
+            <RD,high,low> : 0
+            <RD,high,med> : 0
+            <RD,high,high> : 0
+            <WR,low,low> : 5
+            <WR,low,med> : 4
+            <WR,low,high> : 7
+            <WR,med,low> : 3
+            <WR,med,med> : 6
+            <WR,med,high> : 2
+            <WR,high,low> : 9
+            <WR,high,med> : 7
+            <WR,high,high> : 7
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod2_agent.coverage.cg_fulltrans_1 : 75.00%
+        CVP fulltrans_access : 50.00%
+        Bins:
+            RD : 0
+            WR : 50
+        CVP fulltrans_addr : 100.00%
+        Bins:
+            low : 12
+            med : 16
+            high : 22
+        CVP fulltrans_data : 100.00%
+        Bins:
+            low : 16
+            med : 21
+            high : 13
+        CROSS fulltrans_cross : 50.00%
+        Bins:
+            <RD,low,low> : 0
+            <RD,low,med> : 0
+            <RD,low,high> : 0
+            <RD,med,low> : 0
+            <RD,med,med> : 0
+            <RD,med,high> : 0
+            <RD,high,low> : 0
+            <RD,high,med> : 0
+            <RD,high,high> : 0
+            <WR,low,low> : 3
+            <WR,low,med> : 6
+            <WR,low,high> : 3
+            <WR,med,low> : 7
+            <WR,med,med> : 6
+            <WR,med,high> : 3
+            <WR,high,low> : 6
+            <WR,high,med> : 9
+            <WR,high,high> : 7
+    INST uvm_test_top.marb_tb_env.uvc_sdt_cons_agent.coverage.cg_fulltrans_1 : 75.00%
+        CVP fulltrans_access : 50.00%
+        Bins:
+            RD : 0
+            WR : 150
+        CVP fulltrans_addr : 100.00%
+        Bins:
+            low : 48
+            med : 39
+            high : 63
+        CVP fulltrans_data : 100.00%
+        Bins:
+            low : 52
+            med : 51
+            high : 47
+        CROSS fulltrans_cross : 50.00%
+        Bins:
+            <RD,low,low> : 0
+            <RD,low,med> : 0
+            <RD,low,high> : 0
+            <RD,med,low> : 0
+            <RD,med,med> : 0
+            <RD,med,high> : 0
+            <RD,high,low> : 0
+            <RD,high,med> : 0
+            <RD,high,high> : 0
+            <WR,low,low> : 17
+            <WR,low,med> : 14
+            <WR,low,high> : 17
+            <WR,med,low> : 15
+            <WR,med,med> : 14
+            <WR,med,high> : 10
+            <WR,high,low> : 20
+            <WR,high,med> : 23
+            <WR,high,high> : 20
+TYPE covergroup_delays : 75.00%
+    CVP consumer_delay_rdwr1_ack1 : 75.00%
+    Bins:
+        0 : 0
+        [1,5] : 156
+        [6,15] : 123
+        >15 : 33
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod0_agent.coverage.cg_delays : 25.00%
+        CVP consumer_delay_rdwr1_ack1 : 25.00%
+        Bins:
+            0 : 0
+            [1,5] : 0
+            [6,15] : 2
+            >15 : 0
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod1_agent.coverage.cg_delays : 25.00%
+        CVP consumer_delay_rdwr1_ack1 : 25.00%
+        Bins:
+            0 : 0
+            [1,5] : 0
+            [6,15] : 2
+            >15 : 0
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod2_agent.coverage.cg_delays : 25.00%
+        CVP consumer_delay_rdwr1_ack1 : 25.00%
+        Bins:
+            0 : 0
+            [1,5] : 0
+            [6,15] : 2
+            >15 : 0
+    INST uvm_test_top.marb_tb_env.uvc_sdt_cons_agent.coverage.cg_delays : 25.00%
+        CVP consumer_delay_rdwr1_ack1 : 25.00%
+        Bins:
+            0 : 0
+            [1,5] : 6
+            [6,15] : 0
+            >15 : 0
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod0_agent.coverage.cg_delays_1 : 50.00%
+        CVP consumer_delay_rdwr1_ack1 : 50.00%
+        Bins:
+            0 : 0
+            [1,5] : 0
+            [6,15] : 37
+            >15 : 13
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod1_agent.coverage.cg_delays_1 : 50.00%
+        CVP consumer_delay_rdwr1_ack1 : 50.00%
+        Bins:
+            0 : 0
+            [1,5] : 0
+            [6,15] : 39
+            >15 : 11
+    INST uvm_test_top.marb_tb_env.uvc_sdt_prod2_agent.coverage.cg_delays_1 : 50.00%
+        CVP consumer_delay_rdwr1_ack1 : 50.00%
+        Bins:
+            0 : 0
+            [1,5] : 0
+            [6,15] : 41
+            >15 : 9
+    INST uvm_test_top.marb_tb_env.uvc_sdt_cons_agent.coverage.cg_delays_1 : 25.00%
+        CVP consumer_delay_rdwr1_ack1 : 25.00%
+        Bins:
+            0 : 0
+            [1,5] : 150
+            [6,15] : 0
+            >15 : 0
+TYPE covergroup_ssdt : 33.33%
+    CVP cp_data : 33.33%
+    Bins:
+        data_0 : 0
+        data_max : 0
+        data_others : 156
+    INST uvm_test_top.marb_tb_env.uvc_ssdt_agent.coverage.cg_ssdt : 33.33%
+        CVP cp_data : 33.33%
+        Bins:
+            data_0 : 0
+            data_max : 0
+            data_others : 6
+    INST uvm_test_top.marb_tb_env.uvc_ssdt_agent.coverage.cg_ssdt_1 : 33.33%
+        CVP cp_data : 33.33%
+        Bins:
+            data_0 : 0
+            data_max : 0
+            data_others : 150
+TYPE covergroup_register : 62.50%
+    CVP cp_enable : 50.00%
+    Bins:
+        disabled : 0
+        enabled : 52
+    CVP cp_mode : 100.00%
+    Bins:
+        static : 1
+        dynamic : 51
+    CVP cp_prio0 : 50.00%
+    Bins:
+        zero : 0
+        low : 27
+        high : 24
+        max : 0
+    CVP cp_prio1 : 75.00%
+    Bins:
+        zero : 0
+        low : 29
+        high : 21
+        max : 1
+    CVP cp_prio2 : 50.00%
+    Bins:
+        zero : 0
+        low : 30
+        high : 21
+        max : 0
+    CROSS cross_enable_mode : 50.00%
+    Bins:
+        <disabled,static> : 0
+        <disabled,dynamic> : 0
+        <enabled,static> : 1
+        <enabled,dynamic> : 51
+    INST uvm_test_top.marb_tb_env.register_coverage : 45.83%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 2
+        CVP cp_mode : 100.00%
+        Bins:
+            static : 1
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 0
+            max : 1
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 50.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 1
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_1 : 0.00%
+        CVP cp_enable : 0.00%
+        Bins:
+            disabled : 0
+            enabled : 0
+        CVP cp_mode : 0.00%
+        Bins:
+            static : 0
+            dynamic : 0
+        CVP cp_prio0 : 0.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 0
+            max : 0
+        CVP cp_prio1 : 0.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 0
+            max : 0
+        CVP cp_prio2 : 0.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 0.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 0
+    INST uvm_test_top.marb_tb_env.register_coverage_2 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_3 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_4 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_5 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_6 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_7 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_8 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_9 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_10 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_11 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_12 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_13 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_14 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_15 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_16 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_17 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_18 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_19 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_20 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_21 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_22 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_23 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_24 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_25 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_26 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_27 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_28 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_29 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_30 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_31 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_32 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_33 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_34 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_35 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_36 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_37 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_38 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_39 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_40 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_41 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_42 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_43 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_44 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_45 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_46 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_47 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_48 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_49 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_50 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
+    INST uvm_test_top.marb_tb_env.register_coverage_51 : 33.33%
+        CVP cp_enable : 50.00%
+        Bins:
+            disabled : 0
+            enabled : 1
+        CVP cp_mode : 50.00%
+        Bins:
+            static : 0
+            dynamic : 1
+        CVP cp_prio0 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CVP cp_prio1 : 25.00%
+        Bins:
+            zero : 0
+            low : 0
+            high : 1
+            max : 0
+        CVP cp_prio2 : 25.00%
+        Bins:
+            zero : 0
+            low : 1
+            high : 0
+            max : 0
+        CROSS cross_enable_mode : 25.00%
+        Bins:
+            <disabled,static> : 0
+            <disabled,dynamic> : 0
+            <enabled,static> : 0
+            <enabled,dynamic> : 1
