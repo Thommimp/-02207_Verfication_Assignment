@@ -7,7 +7,7 @@ from cl_marb_tb_base_test import cl_marb_tb_base_test
 from uvc.ssdt.ssdt_if_assertions import if_ssdt_assert_check
 
 
-@pyuvm.test()
+@pyuvm.test(expect_fail=True)
 class cl_marb_tb_ssdt_assert_test(cl_marb_tb_base_test):
 
     async def run_phase(self):

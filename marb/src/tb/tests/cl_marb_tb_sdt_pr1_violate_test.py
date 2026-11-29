@@ -4,7 +4,7 @@ from cocotb.triggers import ClockCycles, FallingEdge
 from cl_marb_tb_base_test import cl_marb_tb_base_test
 
 
-@pyuvm.test()
+@pyuvm.test(expect_fail=True)
 class cl_marb_tb_assert_test(cl_marb_tb_base_test):
 
     async def run_phase(self):

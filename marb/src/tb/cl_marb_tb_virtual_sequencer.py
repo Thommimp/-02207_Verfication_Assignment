@@ -71,8 +71,6 @@ class cl_marb_tb_virtual_sequencer(uvm_sequencer):
         apb_seq = cl_apb_single_seq("write_ctrl_reg")
         apb_seq.s_item = cl_apb_seq_item.create(
             name       = "write_ctrl_reg.apb_item",
-            addr_width = self.cfg.apb_cfg.ADDR_WIDTH,
-            data_width = self.cfg.apb_cfg.DATA_WIDTH,
         )
         apb_seq.s_item.op = OpType.WR
         apb_seq.s_item.addr = CTRL_REG_ADDR
@@ -95,8 +93,6 @@ class cl_marb_tb_virtual_sequencer(uvm_sequencer):
         apb_seq = cl_apb_single_seq("read_ctrl_reg")
         apb_seq.s_item = cl_apb_seq_item.create(
             name       = "read_ctrl_reg.apb_item",
-            addr_width = self.cfg.apb_cfg.ADDR_WIDTH,
-            data_width = self.cfg.apb_cfg.DATA_WIDTH,
         )
         apb_seq.s_item.op   = OpType.RD
         apb_seq.s_item.addr = CTRL_REG_ADDR
@@ -123,8 +119,6 @@ class cl_marb_tb_virtual_sequencer(uvm_sequencer):
         apb_seq = cl_apb_single_seq("write_dprio_reg")
         apb_seq.s_item = cl_apb_seq_item.create(
             name       = "write_dprio_reg.apb_item",
-            addr_width = self.cfg.apb_cfg.ADDR_WIDTH,
-            data_width = self.cfg.apb_cfg.DATA_WIDTH,
         )
         apb_seq.s_item.op   = OpType.WR
         apb_seq.s_item.addr = DPRIO_REG_ADDR
@@ -148,8 +142,6 @@ class cl_marb_tb_virtual_sequencer(uvm_sequencer):
         apb_seq = cl_apb_single_seq("read_dprio_reg")
         apb_seq.s_item = cl_apb_seq_item.create(
             name       = "read_dprio_reg.apb_item",
-            addr_width = self.cfg.apb_cfg.ADDR_WIDTH,
-            data_width = self.cfg.apb_cfg.DATA_WIDTH,
         )
         apb_seq.s_item.op   = OpType.RD
         apb_seq.s_item.addr = DPRIO_REG_ADDR
