@@ -1,6 +1,4 @@
-
-""" Saturation Filter Reference Model
-"""
+from cl_marb_seq_item import cl_marb_seq_item
 
 from pyuvm import uvm_analysis_port, uvm_subscriber
 def calculate_checksum(addr, data):
@@ -38,7 +36,11 @@ class cl_marb_ref_model(uvm_subscriber):
         self.logger.info(f"Ref. model recieved {item}")
 
 
-        output_item = item.clone()
+        output_item = cl_marb_seq_item.create("output_ref_item")
+        output_item.access   = item.access
+        output_item.addr     = item.addr
+        output_item.data     = item.data
+        output_item.checksum = calculate_checksum(addr=item.addr, data=item.data)
 
         out_value = calculate_checksum(addr=item.addr, data=item.data)
 
