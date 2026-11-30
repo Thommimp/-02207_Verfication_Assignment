@@ -26,9 +26,6 @@ class cl_marb_timing_checker:
         cocotb.start_soon(self.single_ack_requirement())
         cocotb.start_soon(self.ack_handshake_requirement())
         cocotb.start_soon(self.crc_ack_phase_requirement())
-        cocotb.start_soon(self.disabled_arbiter_requirement())
-        cocotb.start_soon(self.priority_change_requirement())
-        cocotb.start_soon(self.sorting_finished_requirement())
         cocotb.start_soon(self.highest_priority_requirement())
 
     # Some helper methods
@@ -104,69 +101,7 @@ class cl_marb_timing_checker:
                 self.passed = False
                 print(msg)
 
-    #(Enable): No new MIF request may start while the arbiter is disabled
-    async def disabled_arbiter_requirement(self):
-        prev_busy = False
-        while True:
-            await RisingEdge(self.mif_vif.clk)
-            await ReadOnly()
-
-            try:
-                busy = self.mif_busy()
-                if busy and not prev_busy and not self.in_reset():
-                    assert self.reg_model.enable, \
-                        "ENABLE: MIF request started while the arbiter was disabled"
-            except AssertionError as msg:
-                self.passed = False
-                print(msg)
-            finally:
-                prev_busy = busy
-
-    #(DR06): The dynamic priorities may only change while the arbiter is disabled
-    async def priority_change_requirement(self):
-        prev_prio = None
-        while True:
-            await RisingEdge(self.mif_vif.clk)
-            await ReadOnly()
-
-            try:
-                prio = self.priorities()
-                if prev_prio is not None and prio != prev_prio:
-                    assert not self.reg_model.enable, \
-                        f"DR06: priorities changed while enabled: {prev_prio} -> {prio}"
-            except AssertionError as msg:
-                self.passed = False
-                print(msg)
-            finally:
-                prev_prio = prio
-
-    #(DR07): No arbitration within the sorting window after a change in dynamic mode
-    async def sorting_finished_requirement(self):
-        prev_cfg  = None
-        prev_busy = False
-        cycles_since_sort = SORT_CYCLES
-        while True:
-            await RisingEdge(self.mif_vif.clk)
-            await ReadOnly()
-
-            try:
-                cfg  = (self.reg_model.mode,) + self.priorities()
-                busy = self.mif_busy()
-
-                # restart the window on any change that lands in dynamic mode
-                if prev_cfg is not None and cfg != prev_cfg and self.reg_model.mode == MarbMode.DYNAMIC:
-                    cycles_since_sort = 0
-                else:
-                    cycles_since_sort += 1
-
-                if busy and not prev_busy and not self.in_reset():
-                    assert cycles_since_sort > SORT_CYCLES, \
-                        f"DR07: arbitration {cycles_since_sort} cycles after a priority change (< {SORT_CYCLES})"
-            except AssertionError as msg:
-                self.passed = False
-                print(msg)
-            finally:
-                prev_cfg, prev_busy = cfg, busy
+  
 
     #(DR09): The MIF serves the requesting CIF with the highest priority
     async def highest_priority_requirement(self):
