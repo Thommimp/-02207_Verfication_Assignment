@@ -5,7 +5,7 @@
 from pyuvm import uvm_analysis_port, uvm_subscriber
 
 
-class sat_ref_model(uvm_subscriber):
+class cl_marb_ref_model(uvm_subscriber):
     """ Handler for Reference Model."""
 
     def __init__(self, name="cl_marb_ref_model", parent=None):
