@@ -3,6 +3,7 @@ import vsc
 from pyuvm import uvm_sequence_item
 class cl_marb_seq_item(cl_sdt_seq_item):
     def __init__(self, name="cl_marb_seq_item"):
+        super().__init__(name)
         self.addr = None
         self.data = None  
         self.checksum = None

@@ -55,7 +55,7 @@ class cl_marb_scb(uvm_scoreboard):
 
             # Compare the items
             if (self.consumer_item == self.ref_item):
-                self.succes += 1
+                self.success += 1
                 self.logger.info(f"Items are identical: {self.consumer_item}")
             else:
                 self.logger.error(f"Items not identical: \n \
@@ -68,7 +68,7 @@ class cl_marb_scb(uvm_scoreboard):
     def check_phase(self):
         super().check_phase()
 
-        self.logger.info(f"Scoreboard found {self.succes} successes and {self.failure} failures")
+        self.logger.info(f"Scoreboard found {self.success} successes and {self.failure} failures")
         assert self.failure == 0, f"the test found {self.failure} failed comparisons"
 
     def log_items(self, consumer_item, ref_model_item):
