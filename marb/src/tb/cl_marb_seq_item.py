@@ -2,26 +2,10 @@ from uvc.sdt.cl_sdt_seq_item import cl_sdt_seq_item
 import vsc
 from pyuvm import uvm_sequence_item
 class cl_marb_seq_item(cl_sdt_seq_item):
-    def __init__(self, name="sdt_item2"):
+    def __init__(self, name="cl_marb_seq_item"):
         self.addr = None
         self.data = None  
-    
-    def calculate_checksum(self):
-        polynomial = 0x07
-        crc = 0x00
-
-        payload = (self.addr << 8) | self.data
-
-        for i in range(15, -1, -1):
-            bit = (payload >> i) & 1
-            feedback = ((crc >> 7) & 1) ^ bit
-
-            crc = (crc << 1) & 0xFF
-
-            if feedback:
-                crc ^= polynomial
-
-        return crc
+        self.checksum = None
         
     def __eq__(self, other) -> bool:
         # Defines how sequence items are compared
