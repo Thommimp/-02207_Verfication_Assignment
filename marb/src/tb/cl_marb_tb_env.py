@@ -6,6 +6,7 @@ from cl_marb_tb_reg_model import cl_marb_tb_reg_model
 from cl_marb_tb_virtual_sequencer import cl_marb_tb_virtual_sequencer
 from cl_marb_ref_model import cl_marb_ref_model
 from cl_marb_scb import cl_marb_scb
+from cl_marb_mif_crc_connector import cl_marb_mif_crc_connector
 
 from uvc.apb import cl_apb_agent, if_apb_assert_check
 from uvc.sdt import cl_sdt_agent
@@ -48,6 +49,8 @@ class cl_marb_tb_env(uvm_env):
         self.uvc_ssdt = None
 
         self.apb_agent = None
+
+        self.mif_crc_connector = None
 
     def build_phase(self):
         self.logger.info("Start build_phase() -> MARB env")
@@ -220,6 +223,11 @@ class cl_marb_tb_env(uvm_env):
         
         self.logger.debug(f"Reference Model < {self.ref_model} > created")
 
+        self.mif_crc_connector = cl_marb_mif_crc_connector.create(
+            name="mif_crc_connector",
+            parent=self
+        )
+
         self.logger.info("End build_phase() -> MARB env")
 
     def connect_phase(self):
@@ -244,7 +252,15 @@ class cl_marb_tb_env(uvm_env):
         self.uvc_sdt_prod2.analysis_port.connect(self.ref_model.analysis_export)
 
         # Connect ref model handler analysis port to the scoreboard
-        self.ref_model.analysis_port.connect(self.scoreboard.ref_model_fifo.analysis_export)
+        self.ref_model.analysis_port.connect(self.scoreboard.ref_fifo.analysis_export)
+
+        # Connect CRC and MIF to the connector component
+        self.uvc_sdt_cons.analysis_port.connect(self.mif_crc_connector)
+        self.uvc_ssdt.analysis_port.connect(self.mif_crc_connector)
+
+        # Connect the connector to the Scoreboard
+        self.mif_crc_connector.analysis_port.connect(self.scoreboard.ref_fifo.analysis_export)
+
         self.logger.info("End connect_phase() -> MARB env")
 
     async def run_phase(self):
