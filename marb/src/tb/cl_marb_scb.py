@@ -50,7 +50,18 @@ class cl_marb_scb(uvm_scoreboard):
             consumer_item = await self.consumer_fifo.get()
             ref_item      = await self.ref_fifo.get()
 
+            # Log items as they arrive (only in DEBUG level)
+            self.log_items(self.consumer_item, self.ref_item)
+
             # Compare the items
+            if (self.consumer_item == self.ref_item):
+                self.succes += 1
+                self.logger.info(f"Items are identical: {self.consumer_item}")
+            else:
+                self.logger.error(f"Items not identical: \n \
+                    {self.consumer_item}, \n \
+                    {self.ref_item}")
+                self.failure += 1
 
         self.logger.info("End run_phase() -> Scoreboard")
 
@@ -59,3 +70,16 @@ class cl_marb_scb(uvm_scoreboard):
 
         self.logger.info(f"Scoreboard found {self.succes} successes and {self.failure} failures")
         assert self.failure == 0, f"the test found {self.failure} failed comparisons"
+
+    def log_items(self, consumer_item, ref_model_item):
+        """Print scoreboard items."""
+        separator = "-" * 35
+
+        self.logger.debug(separator)
+        self.logger.debug(" | consumer_item | ref_model_item |")
+        self.logger.debug(f" |   {consumer_item.data:4d}   |   {ref_model_item.data:4d}")
+        self.logger.debug(separator)
+        self.logger.debug(f" | {consumer_item}  |\n | {ref_model_item}  |")
+        self.logger.debug(separator)
+
+
