@@ -14,7 +14,7 @@ class cl_marb_scb(uvm_scoreboard):
         self.ref_fifo        = None
 
         # Recording number of successes and failures
-        self.succes  = 0
+        self.success  = 0
         self.failure = 0
 
 
