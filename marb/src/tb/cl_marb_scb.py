@@ -22,11 +22,11 @@ class cl_marb_scb(uvm_scoreboard):
         self.logger.info("Start build_phase() -> Scoreboard")
         super().build_phase()
 
-        self.cfg = ConfigDB().get(
-            context    = self,
-            inst_name  = "",
-            field_name = "cfg",
-        )
+        # self.cfg = ConfigDB().get(
+        #     context    = self,
+        #     inst_name  = "",
+        #     field_name = "cfg",
+        # )
 
         self.consumer_fifo  = uvm_tlm_analysis_fifo(
             name   = "consumer_fifo",
