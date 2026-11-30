@@ -17,14 +17,14 @@ class cl_marb_mif_crc_connector(uvm_component):
         while(True):
             # Get items from queues
             mif = await self.mif_fifo.get()
-            crc = await self.crc_fifo.get()
+            checksum = await self.crc_fifo.get()
 
             item = cl_marb_seq_item.create("mif_crc_item")
 
             item.access = int(mif.access)
             item.addr = int(mif.addr)
             item.data = int(mif.data)
-            item.crc  = int(crc.data)
+            item.checksum  = int(checksum.data)
 
             self.analysis_port.write(item)
 
