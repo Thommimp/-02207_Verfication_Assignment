@@ -3,7 +3,23 @@
 """
 
 from pyuvm import uvm_analysis_port, uvm_subscriber
+def calculate_checksum(addr, data):
+    # Note: This is currently hardcoded for 8-bit data and address widths
+    polynomial = 0x07 # based off of the SMBus 0b00000111 
+    crc = 0x00
 
+    payload = (addr << 8) | data
+
+    for i in range(15, -1, -1):
+        bit = (payload >> i) & 1
+        feedback = ((crc >> 7) & 1) ^ bit
+
+        crc = (crc << 1) & 0xFF
+
+        if feedback:
+            crc ^= polynomial
+
+    return crc
 
 class cl_marb_ref_model(uvm_subscriber):
     """ Handler for Reference Model."""
@@ -21,27 +37,10 @@ class cl_marb_ref_model(uvm_subscriber):
         # This is the write function of the analysis export from the uvm_subscriber
         self.logger.info(f"Ref. model recieved {item}")
 
-        def calculate_checksum(self, addr, data):
-                # Note: This is currently hardcoded for 8-bit data and address widths
-                polynomial = 0x07 # based off of the SMBus 0b00000111 
-                crc = 0x00
-
-                payload = (addr << 8) | data
-
-                for i in range(15, -1, -1):
-                    bit = (payload >> i) & 1
-                    feedback = ((crc >> 7) & 1) ^ bit
-
-                    crc = (crc << 1) & 0xFF
-
-                    if feedback:
-                        crc ^= polynomial
-
-                return crc
 
         output_item = item.clone()
 
-        out_value = calculate_output(addr=item.addr, data=item.data)
+        out_value = calculate_checksum(addr=item.addr, data=item.data)
 
         output_item.checksum = out_value
 
