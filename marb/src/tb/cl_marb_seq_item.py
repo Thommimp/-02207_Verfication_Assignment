@@ -11,9 +11,8 @@ class cl_marb_seq_item(cl_sdt_seq_item):
         crc = 0x00
 
         payload = (self.addr << 8) | self.data
-        total_width = self.addr_width + 8
 
-        for i in range(total_width - 1, -1, -1):
+        for i in range(15, -1, -1):
             bit = (payload >> i) & 1
             feedback = ((crc >> 7) & 1) ^ bit
 
@@ -23,7 +22,7 @@ class cl_marb_seq_item(cl_sdt_seq_item):
                 crc ^= polynomial
 
         return crc
-    
+        
     def __eq__(self, other) -> bool:
         # Defines how sequence items are compared
         if isinstance(other, cl_marb_seq_item):
