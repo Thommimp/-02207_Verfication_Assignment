@@ -19,8 +19,9 @@ from uvc.ssdt import cl_ssdt_interface
 
 from cl_marb_tb_base_seq import cl_marb_tb_base_seq
 
-from sdt_if_assertions import if_sdt_assert_check
+from cl_marb_sdt_checker import if_sdt_assert_check
 from uvc.ssdt.ssdt_if_assertions import if_ssdt_assert_check
+from cl_marb_timing_checker import cl_marb_timing_checker
 
 _LOG_LEVELS = ["DEBUG", "CRITICAL", "ERROR", "WARNING", "INFO", "NOTSET", "NullHandler"]
 
@@ -71,6 +72,7 @@ class cl_marb_tb_base_test(uvm_test):
         
         
         self.consumer_assert_check_ssdt = None
+        self.cl_marb_timing_checker = None
 
         # Quick fix because of warnings og PYVSC
         warnings.simplefilter("ignore")
@@ -200,6 +202,12 @@ class cl_marb_tb_base_test(uvm_test):
         self.consumer_assert_check_ssdt = if_ssdt_assert_check(
             vif = self.ssdt_cons_if,
         )
+
+        self.marb_timing_check = cl_marb_timing_checker(
+            cif_vifs = [self.sdt_prod0_if, self.sdt_prod1_if, self.sdt_prod2_if],
+            mif_vif  = self.sdt_cons_if,
+        )
+
         self.logger.info("End build_phase() -> MARB base test")
 
     def connect_phase(self):
@@ -256,6 +264,8 @@ class cl_marb_tb_base_test(uvm_test):
             slverr_signal = self.dut.conf_slverr,
         )
 
+        self.marb_timing_check.reg_model = self.marb_tb_env.reg_model
+
         self.logger.info("End connect_phase() -> MARB base test")
 
     async def run_phase(self):
@@ -266,6 +276,7 @@ class cl_marb_tb_base_test(uvm_test):
         self.producer2_assert_check_sdt.check_assertions()
 
         self.consumer_assert_check_sdt.check_assertions()
+        self.marb_timing_check.check_assertions()
         
         cocotb.start_soon(self.consumer_assert_check_ssdt.check_assertions())
 
@@ -313,6 +324,9 @@ class cl_marb_tb_base_test(uvm_test):
        
 
         assert self.consumer_assert_check_ssdt.passed, "consumer's ssdt assertions failed"
+
+        # Check if timing assertions failed
+        assert self.marb_timing_check.passed, "MARB timing assertions failed"
 
         # Creating coverage report with PyVSC in txt format
         try:
