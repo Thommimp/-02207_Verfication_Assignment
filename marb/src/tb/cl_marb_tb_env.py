@@ -4,9 +4,14 @@ from pyuvm import ConfigDB, uvm_env
 
 from cl_marb_tb_reg_model import cl_marb_tb_reg_model
 from cl_marb_tb_virtual_sequencer import cl_marb_tb_virtual_sequencer
+from cl_marb_ref_model import cl_marb_ref_model
+from cl_marb_scb import cl_marb_scb
+
 from uvc.apb import cl_apb_agent, if_apb_assert_check
 from uvc.sdt import cl_sdt_agent
 from uvc.ssdt import cl_ssdt_agent
+
+
 
 
 class cl_marb_tb_env(uvm_env):
@@ -20,6 +25,10 @@ class cl_marb_tb_env(uvm_env):
         self.virtual_sequencer = None
 
         self.reg_model = None
+
+        self.ref_model = None
+
+        self.scoreboard = None
 
         self.uvc_sdt_prod0 = None
         self.uvc_sdt_prod1 = None
@@ -196,6 +205,20 @@ class cl_marb_tb_env(uvm_env):
         )
         self.assert_check_apb.cfg = self.cfg.apb_cfg
 
+        self.logger.debug("Creating Scoreboard...")
+        self.scoreboard = cl_marb_scb.create(
+            name = "cl_marb_tb_scoreboard",
+            parent = self,
+        )
+        self.logger.debug(f"Scoreboard < {self.scoreboard} > created")
+
+
+        self.ref_model = cl_marb_ref_model.create(
+            name = "cl_marb_ref_model",
+            parent = self,
+        )
+        
+        self.logger.debug(f"Reference Model < {self.ref_model} > created")
 
         self.logger.info("End build_phase() -> MARB env")
 
@@ -213,6 +236,15 @@ class cl_marb_tb_env(uvm_env):
 
         self.virtual_sequencer.sdt_cons_agent_sequencer = self.uvc_sdt_cons.sequencer
 
+        #self.uvc_ssdt_consumer.analysis_port.connect(self.scoreboard.uvc_ssdt_consumer_fifo.analysis_export)
+
+        # Connect producer agent analysis port with ref. model
+        self.uvc_sdt_prod0.analysis_port.connect(self.ref_model.analysis_export)
+        self.uvc_sdt_prod1.analysis_port.connect(self.ref_model.analysis_export)
+        self.uvc_sdt_prod2.analysis_port.connect(self.ref_model.analysis_export)
+
+        # Connect ref model handler analysis port to the scoreboard
+        self.ref_model.analysis_port.connect(self.scoreboard.ref_model_fifo.analysis_export)
         self.logger.info("End connect_phase() -> MARB env")
 
     async def run_phase(self):
