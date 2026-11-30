@@ -244,8 +244,6 @@ class cl_marb_tb_env(uvm_env):
 
         self.virtual_sequencer.sdt_cons_agent_sequencer = self.uvc_sdt_cons.sequencer
 
-        #self.uvc_ssdt_consumer.analysis_port.connect(self.scoreboard.uvc_ssdt_consumer_fifo.analysis_export)
-
         # Connect producer agent analysis port with ref. model
         self.uvc_sdt_prod0.analysis_port.connect(self.ref_model.analysis_export)
         self.uvc_sdt_prod1.analysis_port.connect(self.ref_model.analysis_export)
@@ -255,11 +253,11 @@ class cl_marb_tb_env(uvm_env):
         self.ref_model.analysis_port.connect(self.scoreboard.ref_fifo.analysis_export)
 
         # Connect CRC and MIF to the connector component
-        self.uvc_sdt_cons.analysis_port.connect(self.mif_crc_connector)
-        self.uvc_ssdt.analysis_port.connect(self.mif_crc_connector)
+        self.uvc_sdt_cons.analysis_port.connect(self.mif_crc_connector.mif_fifo.analysis_export)
+        self.uvc_ssdt.analysis_port.connect(self.mif_crc_connector.crc_fifo.analysis_export)
 
         # Connect the connector to the Scoreboard
-        self.mif_crc_connector.analysis_port.connect(self.scoreboard.ref_fifo.analysis_export)
+        self.mif_crc_connector.analysis_port.connect(self.scoreboard.consumer_fifo.analysis_export)
 
         self.logger.info("End connect_phase() -> MARB env")
 
