@@ -47,8 +47,8 @@ class cl_marb_scb(uvm_scoreboard):
 
         while True:
             # Get items for queues
-            consumer_item = await self.consumer_fifo.get()
-            ref_item      = await self.ref_fifo.get()
+            self.consumer_item = await self.consumer_fifo.get()
+            self.ref_item      = await self.ref_fifo.get()
 
             # Log items as they arrive (only in DEBUG level)
             self.log_items(self.consumer_item, self.ref_item)
