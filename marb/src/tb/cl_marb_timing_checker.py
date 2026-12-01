@@ -3,23 +3,20 @@ from cocotb.triggers import ReadOnly, RisingEdge
 
 from cl_marb_common import MarbMode
 
-SORT_CYCLES = 6   # spec: internal priority update takes 6 clock cycles (DR07)
+
 
 
 class cl_marb_timing_checker:
 
-    def __init__(self, cif_vifs = None, mif_vif = None, name = "cl_marb_timing_checker"):
-
+    def __init__(self, prod_vifs=None, sdt_vif=None, ssdt_vif=None, name="cl_marb_timing_checker"):
         self.name = name
 
-        # Handles to the 3 CIFs (producers) and the MIF (consumer)
-        self.cif_vifs = cif_vifs
-        self.mif_vif  = mif_vif
+        # Interfaces for the three producers, the SDT consumer, and the SSDT consumer.
+        self.prod_vifs = prod_vifs
+        self.sdt_vif = sdt_vif
+        self.ssdt_vif = ssdt_vif
 
-        # Register model mirror, set in the env connect_phase
         self.reg_model = None
-
-        # Set as false if any assertion fail
         self.passed = True
 
     def check_assertions(self):
@@ -28,113 +25,108 @@ class cl_marb_timing_checker:
         cocotb.start_soon(self.crc_ack_phase_requirement())
         cocotb.start_soon(self.highest_priority_requirement())
 
-    # Some helper methods
     @staticmethod
     def bit(sig):
         return str(sig.value) == "1"
 
-    def in_reset(self):
-        return self.bit(self.mif_vif.rst)
-
-    def cif_acks(self):
-        return [self.bit(v.ack) for v in self.cif_vifs]
+    def prod_acks(self):
+        return [self.bit(vif.ack) for vif in self.prod_vifs]
 
     def requesting(self):
-        """Indices of the CIFs currently driving rd or wr."""
-        return [i for i, v in enumerate(self.cif_vifs) if self.bit(v.rd) or self.bit(v.wr)]
+        """Return the indices of producers currently driving rd or wr."""
+        return [
+            i for i, vif in enumerate(self.prod_vifs)
+            if self.bit(vif.rd) or self.bit(vif.wr)
+        ]
 
-    def mif_busy(self):
-        return self.bit(self.mif_vif.rd) or self.bit(self.mif_vif.wr)
+    def sdt_busy(self):
+        return self.bit(self.sdt_vif.rd) or self.bit(self.sdt_vif.wr)
 
     def priorities(self):
         return (self.reg_model.prio0, self.reg_model.prio1, self.reg_model.prio2)
 
     def expected_winner(self, req):
-        """Highest priority requesting CIF; ties and static mode -> lowest index."""
+        """Pick the highest-priority producer. Static mode and ties use index order."""
         if self.reg_model.mode == MarbMode.DYNAMIC:
             prio = [p or 0 for p in self.priorities()]
             return sorted(req, key=lambda i: (-prio[i], i))[0]
         return min(req)
 
-    # Assertions
-
-    #(DR08): Two or more CIFs cannot be acked in the same clock cycle
+    # DR08: At most one producer can receive an ACK per clock cycle.
     async def single_ack_requirement(self):
         while True:
-            await RisingEdge(self.mif_vif.clk)
+            await RisingEdge(self.sdt_vif.clk)
             await ReadOnly()
 
             try:
-                acks = self.cif_acks()
-                assert sum(acks) <= 1, \
-                    f"DR08: several CIFs acked in the same cycle: {acks}"
+                acks = self.prod_acks()
+                assert sum(acks) <= 1, (
+                    f"DR08: several producers received an ACK in the same cycle: {acks}"
+                )
             except AssertionError as msg:
                 self.passed = False
                 print(msg)
 
-    #(DR10): A CIF is acked only together with the MIF ack, and every MIF ack acks a CIF
+    # DR10: The SDT consumer ACK and a producer ACK must occur in the same cycle.
     async def ack_handshake_requirement(self):
         while True:
-            await RisingEdge(self.mif_vif.clk)
+            await RisingEdge(self.sdt_vif.clk)
             await ReadOnly()
 
             try:
-                acks  = self.cif_acks()
-                m_ack = self.bit(self.mif_vif.ack)
-                assert any(acks) == m_ack, \
-                    f"DR10: m_ack was {int(m_ack)} but CIF acks were {acks}"
+                acks = self.prod_acks()
+                sdt_ack = self.bit(self.sdt_vif.ack)
+                assert any(acks) == sdt_ack, (
+                    f"DR10: SDT consumer ACK was {int(sdt_ack)}, producer ACKs were {acks}"
+                )
             except AssertionError as msg:
                 self.passed = False
                 print(msg)
 
-    #(DR13): The CRC is broadcast (crc_valid high) exactly in the MIF ack phase
+    # DR13: CRC valid must be high exactly when the SDT consumer ACK is high.
     async def crc_ack_phase_requirement(self):
         while True:
-            await RisingEdge(self.mif_vif.clk)
+            await RisingEdge(self.sdt_vif.clk)
             await ReadOnly()
 
             try:
-                m_ack = self.bit(self.mif_vif.ack)
-                assert self.bit(cocotb.top.crc_valid) == m_ack, \
-                    f"DR13: crc_valid was {cocotb.top.crc_valid.value} but m_ack was {int(m_ack)}"
+                sdt_ack = self.bit(self.sdt_vif.ack)
+                crc_valid = self.bit(self.ssdt_vif.valid)
+                assert crc_valid == sdt_ack, (
+                    f"DR13: crc_valid={int(crc_valid)}, sdt_ack={int(sdt_ack)}"
+                )
             except AssertionError as msg:
                 self.passed = False
                 print(msg)
 
-  
-
-    #(DR09): The MIF serves the requesting CIF with the highest priority
+    # DR09: The SDT consumer serves the highest-priority requesting producer.
     async def highest_priority_requirement(self):
-        prev_req, prev_busy = [], False
-        pending_winner, req_at_decision = None, []
+        previous_requests = []
+        was_busy = False
+        expected = None
+
         while True:
-            await RisingEdge(self.mif_vif.clk)
+            await RisingEdge(self.sdt_vif.clk)
             await ReadOnly()
 
-            try:
-                if self.in_reset():
-                    pending_winner = None
-                    continue
+            busy = self.sdt_busy()
 
-                busy  = self.mif_busy()
-                m_ack = self.bit(self.mif_vif.ack)
+            # Pick the winner when a new SDT consumer request starts.
+            if busy and not was_busy and self.reg_model.enable:
+                # Use the producer requests sampled on the previous cycle.
+                if previous_requests:
+                    expected = self.expected_winner(previous_requests)
+                else:
+                    self.passed = False
+                    print("DR09: SDT consumer request started with no pending producer request")
 
-                # new MIF request: the arbiter decided on last cycle's requests
-                if busy and not prev_busy and self.reg_model.enable:
-                    assert prev_req, "DR09: MIF request started but no CIF was requesting"
-                    pending_winner  = self.expected_winner(prev_req)
-                    req_at_decision = prev_req
+            # Check the saved winner when the SDT consumer acknowledges the request.
+            if expected is not None and self.bit(self.sdt_vif.ack):
+                # The expected producer must receive the ACK.
+                if not self.prod_acks()[expected]:
+                    self.passed = False
+                    print(f"DR09: expected producer {expected} to receive the ACK")
+                expected = None
 
-                # on the ack: the served CIF must be the expected winner
-                if m_ack and pending_winner is not None:
-                    acks   = self.cif_acks()
-                    served = acks.index(True) if any(acks) else None
-                    expected, pending_winner = pending_winner, None
-                    assert served == expected, \
-                        f"DR09: served CIF{served}, expected CIF{expected} " \
-                        f"(requests={req_at_decision}, mode={self.reg_model.mode}, prio={self.priorities()})"
-            except AssertionError as msg:
-                self.passed = False
-                print(msg)
-            finally:
-                prev_req, prev_busy = self.requesting(), self.mif_busy()
+            previous_requests = self.requesting()
+            was_busy = busy

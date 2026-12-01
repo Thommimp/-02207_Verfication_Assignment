@@ -204,8 +204,9 @@ class cl_marb_tb_base_test(uvm_test):
         )
 
         self.marb_timing_check = cl_marb_timing_checker(
-            cif_vifs = [self.sdt_prod0_if, self.sdt_prod1_if, self.sdt_prod2_if],
-            mif_vif  = self.sdt_cons_if,
+            prod_vifs = [self.sdt_prod0_if, self.sdt_prod1_if, self.sdt_prod2_if],
+            sdt_vif = self.sdt_cons_if,
+            ssdt_vif = self.ssdt_cons_if
         )
 
         self.logger.info("End build_phase() -> MARB base test")
