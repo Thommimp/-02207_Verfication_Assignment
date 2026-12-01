@@ -24,12 +24,12 @@ class cl_marb_tb_random_test(cl_marb_tb_base_test):
         self.raise_objection()
         await super().run_phase()
 
-        for iteration in range(50):
+        for iteration in range(500):
             await self.virtual_sequence.start(
                 seqr=self.marb_tb_env.virtual_sequencer
             )
             self.logger.info(
-                f"Completed randomized virtual sequence iteration {iteration + 1}/50"
+                f"Completed randomized virtual sequence iteration {iteration + 1}/500"
             )
 
         self.drop_objection()
