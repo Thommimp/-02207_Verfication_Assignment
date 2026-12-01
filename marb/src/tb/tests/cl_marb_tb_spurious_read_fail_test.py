@@ -5,7 +5,6 @@ from cl_marb_tb_base_seq import cl_marb_tb_base_seq
 from vseqs.cl_marb_tb_spurious_read_seq import cl_marb_tb_spurious_read_seq
 
 from cl_marb_tb_base_test import cl_marb_tb_base_test
-from cl_marb_tb_histogram import render_histogram
 
 
 @pyuvm.test()
